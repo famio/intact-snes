@@ -1,0 +1,9 @@
+target/
+.DS_Store
+
+# Test ROMs, dumps and copyrighted game data: never commit.
+.test-data
+*.sfc
+*.smc
+*.srm
+*.rom

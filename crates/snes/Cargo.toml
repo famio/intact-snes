@@ -1,0 +1,15 @@
+[package]
+name = "intact-snes"
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+description = "A Super Nintendo (Super Famicom) emulator core"
+license = "MIT OR Apache-2.0"
+keywords = ["snes", "super-famicom", "emulator", "65816"]
+categories = ["emulators"]
+rust-version = "1.89"
+readme = "README.md"
+
+[dependencies]
+intact-arm = "0.1.1"
+intact-state = "0.1.0"

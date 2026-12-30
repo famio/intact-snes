@@ -1,0 +1,12 @@
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+repository = "https://github.com/famio/intact-snes"
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
